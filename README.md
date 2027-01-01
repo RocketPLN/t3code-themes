@@ -2,7 +2,7 @@
 
 ## Christmas Theme
 
-A black chat background with falling pixel snow, occasional shooting stars, a winter forest in the sidebar, and Santa hats on the T3 logo and message composer. Red accents highlight actions.
+A snowy pixel-art mountain village along the bottom of the chat with falling pixel snow, occasional shooting stars, a winter forest in the sidebar, and Santa hats on the T3 logo and message composer. Red accents highlight actions.
 
 [Download Christmas Theme](https://raw.githubusercontent.com/RocketPLN/t3code-themes/main/christmas-theme.json) (save the page as JSON).
 
